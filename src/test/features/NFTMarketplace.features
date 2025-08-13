@@ -1,0 +1,6 @@
+Feature: NFT Marketplace
+  Scenario: Add NFT to cart
+    Given user is on NFT page
+    When user adds an NFT to the cart
+    And proceeds to checkout with payment data
+    Then payment should be successful
